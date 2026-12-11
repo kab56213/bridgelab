@@ -8,6 +8,10 @@ BridgeLab is an independent, Python-based learning platform for practical data, 
 
 > **Portfolio repository:** This public source snapshot excludes the live participant database, uploaded submissions, deployment credentials, and private production configuration. Some workflows need initialization to run locally.
 
+## Project portfolio
+
+BridgeLab brings together challenge design, synthetic datasets, participant workflows, scoring and submission security. Explore my other deployed project, [TransferPath](https://github.com/kab56213/TransferPath), for an example of education-focused data analytics and REST API development.
+
 ## Why I Built It
 
 I wanted to create an environment where people learn by solving realistic problems, not just watching tutorials. BridgeLab brings project briefs, data resources, participant workflows, and structured evaluation together.
@@ -88,7 +92,7 @@ BridgeLab has evolved beyond its pilot design and includes application modules a
 
 - Document reproducible local database initialization.
 - Add screenshots and a walkthrough.
-- Set up automated CI testing.
+- Expand automated CI testing and document its coverage.
 - Improve dependency and security checks.
 
 ## Attribution
